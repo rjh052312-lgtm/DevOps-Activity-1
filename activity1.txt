@@ -1,0 +1,14 @@
+SCM using GitHub
+
+This repository is created as part of DevOps Activity 1.
+
+Objective:
+To understand Source Code Management using GitHub.
+
+Steps:
+1. Created a repository
+2. Added a file
+3. Committed changes
+
+Outcome:
+Learned basic GitHub operations
